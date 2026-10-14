@@ -1,9 +1,9 @@
-## Interface: 120100
+## Interface: 120105
 ## Title: SimC Override
 ## Notes: Adds spec and talent build overrides to the /simc export for Raidbots. Sim any build on your current gear, no respec needed.
 ## IconTexture: Interface\AddOns\SimCOverride\logo.tga
 ## Author: Korl
-## Version: 12.1.0-03
+## Version: 12.1.5-01
 ## Dependencies: SimulationCraft
 ## OptionalDeps: TalentLoadoutManager, TalentLoadoutsEx
 ## SavedVariables: SimCOverrideDB
